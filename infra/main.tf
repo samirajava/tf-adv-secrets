@@ -3,7 +3,7 @@ provider "aws" {
 }
 
 data "aws_secretsmanager_secret_version" "api" {
-  secret_id = "pdev/app/api_key_samira"
+  secret_id = "dev/app/api_key_samira"
 }
 
 resource "aws_instance" "secure_app" {
